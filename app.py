@@ -34,7 +34,7 @@ avg_ticket = ab.loc[ab["OrderValueINR"] > 0, "OrderValueINR"].mean()
 
 c1,c2,c3,c4 = st.columns(4)
 c1.metric("Total Revenue", f"₹{revenue:,.0f}")
-c2.metric("Active Users", f"{active_users:,}")
+c2.metric("Registered Users", f"{active_users:,}")
 c3.metric("Churn Rate", f"{churn_pct:.1%}")
 c4.metric("Avg Ticket Size", f"₹{avg_ticket:,.0f}")
 
