@@ -1,5 +1,10 @@
 # Interactive BI Dashboard
 
+
+<p align="center">
+  <img src="assets/project-overview.svg" alt="interactive bi dashboard project overview" width="100%">
+</p>
+
 A Streamlit portfolio dashboard that brings together four synthetic datasets to demonstrate KPI reporting, traffic analysis, churn segmentation, A/B experiment comparison and regional market visualization.
 
 ## Dashboard sections
